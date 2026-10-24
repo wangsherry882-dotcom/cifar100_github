@@ -1,0 +1,7 @@
+# 依照保留脚本导入整理，非原实验环境版本锁定。
+torch
+torchvision
+timm>=1.0.30,<2.0.0
+numpy
+pandas
+matplotlib

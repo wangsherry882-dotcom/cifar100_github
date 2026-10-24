@@ -1,0 +1,3 @@
+﻿Model,Best Epoch,Best Val Acc (%),Final Train Acc (%),Final Val Acc (%),Final Train Loss,Final Val Loss,Test Acc (%),Test Loss
+No-FFN,36.00 ± 3.00,59.00 ± 1.35,99.98 ± 0.00,58.75 ± 1.46,0.0063 ± 0.0006,2.0354 ± 0.0778,58.23 ± 0.75,1.9293 ± 0.0387
+Standard,41.67 ± 1.53,87.49 ± 0.08,99.98 ± 0.00,87.35 ± 0.08,0.0003 ± 0.0000,0.7870 ± 0.0090,87.61 ± 0.04,0.7424 ± 0.0077

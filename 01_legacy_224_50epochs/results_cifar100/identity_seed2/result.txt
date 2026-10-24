@@ -1,0 +1,8 @@
+mode=identity
+dataset=CIFAR100
+epochs=50
+seed=2
+best_val_acc=54.74
+test_acc=55.95
+test_loss=1.6955971853256226
+total_params=29206372

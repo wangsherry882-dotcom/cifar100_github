@@ -1,0 +1,4 @@
+﻿Model,Runs,Test runs,Best val acc (%),Test acc (%),Final train acc (%),Test loss
+Standard FFN,3,3,58.43 ± 0.43,58.90 ± 0.48,99.98 ± 0.00,2.5244 ± 0.0521
+No-FFN,3,3,59.00 ± 1.35,58.23 ± 0.75,99.98 ± 0.00,1.9293 ± 0.0387
+Identity-FFN,3,3,54.90 ± 0.35,55.74 ± 0.48,89.68 ± 0.25,1.6847 ± 0.0158

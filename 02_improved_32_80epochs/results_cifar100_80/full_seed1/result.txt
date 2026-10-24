@@ -1,0 +1,11 @@
+mode=full
+dataset=CIFAR100
+image_size=32
+patch_size=4
+trainable_scope=classifier_head
+epochs=80
+seed=1
+best_val_acc=68.82
+test_acc=68.28
+test_loss=1.2182485446929932
+total_params=85221220

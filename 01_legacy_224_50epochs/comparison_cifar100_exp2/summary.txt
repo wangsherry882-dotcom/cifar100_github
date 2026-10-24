@@ -1,0 +1,10 @@
+CIFAR-100 experiment 2
+Accuracy unit: percent; SD: sample standard deviation over 3 seeds.
+Best validation accuracy is NOT independent test accuracy.
+
+Config          Best val acc          Final val acc         
+ffn_768         58.99 +/- 0.46     58.89 +/- 0.48
+ffn_1536        59.25 +/- 0.73     59.23 +/- 0.72
+ffn_3072        59.35 +/- 0.76     59.25 +/- 0.80
+ffn_6144        57.05 +/- 0.51     56.93 +/- 0.38
+ffn_deep1536    58.84 +/- 0.26     58.78 +/- 0.33

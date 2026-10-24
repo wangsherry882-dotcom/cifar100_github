@@ -1,0 +1,19 @@
+# 数据集与模型权重
+**/data/
+**/data_cifar100/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.tar.gz
+*.zip
+# 缓存与本地配置
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.env
+*.log
+# 保留正式 CSV、TXT、JSON、PNG、PDF 与报告 DOCX。

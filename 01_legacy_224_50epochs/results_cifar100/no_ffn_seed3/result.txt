@@ -1,0 +1,8 @@
+mode=no_ffn
+dataset=CIFAR100
+epochs=50
+seed=3
+best_val_acc=60.24
+test_acc=58.98
+test_loss=1.926008879852295
+total_params=29187940

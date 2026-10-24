@@ -1,0 +1,926 @@
+[
+  {
+    "source": "10.20前/train_ffn_ablation.py",
+    "destination": "01_legacy_224_50epochs/code/train_ffn_ablation.py",
+    "sha256": "6b86e772f1f2a5166bac1d1306d8d189ffa349d2426aaeacea0c3c1754c669c2"
+  },
+  {
+    "source": "10.20前/train_ffn_structure.py",
+    "destination": "01_legacy_224_50epochs/code/train_ffn_structure.py",
+    "sha256": "9cfde25e675e4655ffb5c01149a8009c4b8cec0dae0cec68422e2082e3c4ae40"
+  },
+  {
+    "source": "10.20前/summarize_cifar100.py",
+    "destination": "01_legacy_224_50epochs/code/summarize_cifar100.py",
+    "sha256": "2c361c7d05d7bf1672dc0fece0f6928ac78917ec379a05ba1adf3d2ee0c17001"
+  },
+  {
+    "source": "10.20前/compare_standard_noffn.py",
+    "destination": "01_legacy_224_50epochs/code/compare_standard_noffn.py",
+    "sha256": "f80008c5e079a0ac23bb37cb0831dc994777c74d21e7b5efa2edef89fe1a92cb"
+  },
+  {
+    "source": "10.20前/compare_exp2.py",
+    "destination": "01_legacy_224_50epochs/code/compare_exp2.py",
+    "sha256": "7aed10a60c0caa003de3cb4d91e9d961a899c9e4b5e22b07d3d42527d6a8106d"
+  },
+  {
+    "source": "10.20前/train_cifar100_pretrained_standard.py",
+    "destination": "01_legacy_224_50epochs/code/archive/train_cifar100_pretrained_standard.py",
+    "sha256": "cf732deeca53c3ff34448c6d4f3a99962a0a4dd423ff1b315de70ef001597632"
+  },
+  {
+    "source": "10.20前/results_cifar100/full_seed1/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100/full_seed1/history.csv",
+    "sha256": "4abd2e9a2609cdfaced634894d347299cb9320c78d68f4b34982b48b3cf96359"
+  },
+  {
+    "source": "10.20前/results_cifar100/full_seed1/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100/full_seed1/result.txt",
+    "sha256": "0fa8b044df2521c484fb3e1eabf31726d17c35d4954d8e7332005134d220d235"
+  },
+  {
+    "source": "10.20前/results_cifar100/full_seed2/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100/full_seed2/history.csv",
+    "sha256": "e65ebe42fba9eba962681ecf7ae89979e8e2350a65ab475cf39d7b00ad8ea0f7"
+  },
+  {
+    "source": "10.20前/results_cifar100/full_seed2/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100/full_seed2/result.txt",
+    "sha256": "8faabf2cd1bfc13a105c7d2c9f7ef2dd674a856b9d8cbf798c380c8dac4bab6c"
+  },
+  {
+    "source": "10.20前/results_cifar100/full_seed3/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100/full_seed3/history.csv",
+    "sha256": "cd50273e9afc8ce120f5e91427f899f4e8b9da90b3adb4dd97086d1686f01a11"
+  },
+  {
+    "source": "10.20前/results_cifar100/full_seed3/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100/full_seed3/result.txt",
+    "sha256": "c77ab10a6240e182cb07d78439538889ce1ac57037c4ecf98670190ca4e0e070"
+  },
+  {
+    "source": "10.20前/results_cifar100/identity_seed1/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100/identity_seed1/history.csv",
+    "sha256": "00fabd07f8c9a976cdf1bb8e16f581599bca8f7e8db89f7445d53542e6d389f8"
+  },
+  {
+    "source": "10.20前/results_cifar100/identity_seed1/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100/identity_seed1/result.txt",
+    "sha256": "9981a5b89398ca9f8d6d89e2aa06763281d6f240360a46b70340afb0e0b82a3c"
+  },
+  {
+    "source": "10.20前/results_cifar100/identity_seed2/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100/identity_seed2/history.csv",
+    "sha256": "645dbf325c276dfcaa42d586c439589926a4b29c8477ca48d750f904cfb85d6c"
+  },
+  {
+    "source": "10.20前/results_cifar100/identity_seed2/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100/identity_seed2/result.txt",
+    "sha256": "326c82e1f4e077b107c2f794a210ea9807245a45e60739461130a78193c6a9e0"
+  },
+  {
+    "source": "10.20前/results_cifar100/identity_seed3/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100/identity_seed3/history.csv",
+    "sha256": "11f473cc20ae881f12bb57bd9e22897438d390cdb87d6ece1a58718e0b3ec225"
+  },
+  {
+    "source": "10.20前/results_cifar100/identity_seed3/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100/identity_seed3/result.txt",
+    "sha256": "764df31cea5c0ac6ffb0717d8742b949d7708a7bf43539c66da8fef98b71a4df"
+  },
+  {
+    "source": "10.20前/results_cifar100/no_ffn_seed1/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100/no_ffn_seed1/history.csv",
+    "sha256": "4459fdca41c619d298b8958e9c052cd1b6f62f72bc5b360a9dd05da70320de86"
+  },
+  {
+    "source": "10.20前/results_cifar100/no_ffn_seed1/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100/no_ffn_seed1/result.txt",
+    "sha256": "2972e2f6dc045bc8e220e91ce5f12e066f6cb6517a02f2fa745ebe00744a73c9"
+  },
+  {
+    "source": "10.20前/results_cifar100/no_ffn_seed2/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100/no_ffn_seed2/history.csv",
+    "sha256": "8d3281a272c9e2a5603121be2ec7252ca9cecab9bf556a68bf914cf8325ade2a"
+  },
+  {
+    "source": "10.20前/results_cifar100/no_ffn_seed2/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100/no_ffn_seed2/result.txt",
+    "sha256": "5fcf1bb10fbfe3499255dc3562d6b9e3faed2fcd17a107e09416e920e500dec8"
+  },
+  {
+    "source": "10.20前/results_cifar100/no_ffn_seed3/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100/no_ffn_seed3/history.csv",
+    "sha256": "6432d2d96c03d917983896aa8130b2f521e48e774137c4f125618b82786f9b23"
+  },
+  {
+    "source": "10.20前/results_cifar100/no_ffn_seed3/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100/no_ffn_seed3/result.txt",
+    "sha256": "b504578008d7059bb219bb4ad73e8066d8efc4a797f3868e40fcde531120c24c"
+  },
+  {
+    "source": "10.20前/results_cifar100_pretrained/full_seed1/config_pretrained_standard.json",
+    "destination": "01_legacy_224_50epochs/results_cifar100_pretrained/full_seed1/config_pretrained_standard.json",
+    "sha256": "d4656e68ab6c97e6774614e06c0ebbe84d8e65db2b2c74dfb5c3b14d73f2d186"
+  },
+  {
+    "source": "10.20前/results_cifar100_pretrained/full_seed1/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_pretrained/full_seed1/history.csv",
+    "sha256": "22567062280938a522432f42cfb04e68568fccc0c28ca84c3c193c2d8c6cfb41"
+  },
+  {
+    "source": "10.20前/results_cifar100_pretrained/full_seed1/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_pretrained/full_seed1/result.txt",
+    "sha256": "76914a03d47d5d57fed350e9faca32ae4a52a6197295f667330d957d70135b35"
+  },
+  {
+    "source": "10.20前/results_cifar100_pretrained/full_seed2/config_pretrained_standard.json",
+    "destination": "01_legacy_224_50epochs/results_cifar100_pretrained/full_seed2/config_pretrained_standard.json",
+    "sha256": "c41510dc13465fa19d0015fb329139da0342575291e94502fddf18c14b4a1494"
+  },
+  {
+    "source": "10.20前/results_cifar100_pretrained/full_seed2/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_pretrained/full_seed2/history.csv",
+    "sha256": "d3007762450034e694d1b3d9de9d34d669ee904b184553c543ea8497d9168748"
+  },
+  {
+    "source": "10.20前/results_cifar100_pretrained/full_seed2/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_pretrained/full_seed2/result.txt",
+    "sha256": "15cb1aa529bb62f7160cc6239ae0d6e3702091a5cd8644ea1a2f8ebcec215a06"
+  },
+  {
+    "source": "10.20前/results_cifar100_pretrained/full_seed3/config_pretrained_standard.json",
+    "destination": "01_legacy_224_50epochs/results_cifar100_pretrained/full_seed3/config_pretrained_standard.json",
+    "sha256": "194442b695264ad5187b990470ecfde4e0796fc2edc9d1e27e373afd61ac3e2a"
+  },
+  {
+    "source": "10.20前/results_cifar100_pretrained/full_seed3/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_pretrained/full_seed3/history.csv",
+    "sha256": "627b1f492a1fd94aba2a46eda8db2cd53c5280b64c727a5278ae3c1ee938debd"
+  },
+  {
+    "source": "10.20前/results_cifar100_pretrained/full_seed3/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_pretrained/full_seed3/result.txt",
+    "sha256": "8c1f962a86b054ac5389f5a7075320c0ad86bd55570e768a48afa51d32992a0d"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_1536_seed1/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_1536_seed1/history.csv",
+    "sha256": "7f89f3cba25e60d9cab8b40629d6cca36fbc258b87a018c8abdbed6b949db996"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_1536_seed1/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_1536_seed1/result.txt",
+    "sha256": "c350caa355e2807fc8cddf231402c5eb6fe0b714be4171f2f2dbea0f569b3a97"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_1536_seed2/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_1536_seed2/history.csv",
+    "sha256": "2c6315a3edcc5873360498237a231201d4022f7c12f4d0bbe30242d50c8cb104"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_1536_seed2/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_1536_seed2/result.txt",
+    "sha256": "b8423fda549dd199fb5ca776c1aa5bd13ac5e19552118b1afa3d1260699179bf"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_1536_seed3/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_1536_seed3/history.csv",
+    "sha256": "b2e7a7ab63d643d279bb80947efca695c9f1cc378d534aa89ee9aaeed68558d6"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_1536_seed3/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_1536_seed3/result.txt",
+    "sha256": "8a957eadb79d50a3f32c11c43c88ddc6d43a8d22f9739e887c08df4b81ea6b13"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_3072_seed1/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_3072_seed1/history.csv",
+    "sha256": "3c6f9de0dbbbe0c6478aa5a5a59d0a3da28010218beb9088ec6f61727f4db075"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_3072_seed1/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_3072_seed1/result.txt",
+    "sha256": "85be03c839a610c6f173e81eb0fdc05850643bf841c914df23af44df7a129111"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_3072_seed2/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_3072_seed2/history.csv",
+    "sha256": "f1717120604296b413712d30d193e209289d89400e768dbf3ba513338c0e800f"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_3072_seed2/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_3072_seed2/result.txt",
+    "sha256": "4d302b7416dce6906fe4f08684cfe7fa1d61d0fbafc7f10a7b0f2797ddf8eee0"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_3072_seed3/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_3072_seed3/history.csv",
+    "sha256": "fdb069f45913ec589853f70f180e62a39c8f199a9c5c85e964adae7638eb7353"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_3072_seed3/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_3072_seed3/result.txt",
+    "sha256": "7e6e19afdeb57f815a0211b5d8214c4c71102692b10a2a44af5fe37970658ed3"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_6144_seed1/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_6144_seed1/history.csv",
+    "sha256": "c07ae13b3fe3e890dabb85c1ce3f8ad5bb43b67bd084715d6204af5ce71ffd12"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_6144_seed1/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_6144_seed1/result.txt",
+    "sha256": "8d4b66a7ec654ffd80a0c626310596b5382ccbc4f71d28969886eec73136f3ac"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_6144_seed2/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_6144_seed2/history.csv",
+    "sha256": "7177c020b8650c8ee8d45fff09c90b1e6c40cb9a6f392383efe8fad29f05477d"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_6144_seed2/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_6144_seed2/result.txt",
+    "sha256": "f4aa74a00e7e61e32a7b484a335f2888d881442a3195a5341e5574e931d6f1ee"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_6144_seed3/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_6144_seed3/history.csv",
+    "sha256": "3f23a89ef98abf6e599ffdd74cf9cb0635918c6c3a9d83ac5dd8fcc614a0179d"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_6144_seed3/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_6144_seed3/result.txt",
+    "sha256": "988bb574eedd17d9088f22d83b54ae82fd1e80e565b40c7d43db4740dc8cd5e9"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_768_seed1/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_768_seed1/history.csv",
+    "sha256": "058d273b82b1a19e1c0888f4bc9ea1ae2ff22c4f447115791f5802eb03cc6fcf"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_768_seed1/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_768_seed1/result.txt",
+    "sha256": "9bef05f206c3b0ece7d06d07c8639bcee85c5b79021538ab9469db2964f6a8d5"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_768_seed2/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_768_seed2/history.csv",
+    "sha256": "0d89c67fb78e93f36f760a452889db88a59c3651519c9a85e1c91e0fd346a792"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_768_seed2/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_768_seed2/result.txt",
+    "sha256": "c7505ae3a24fc85120b31e42ff044a6d2d55cdaf09d9a6b44b7db2c7dc56c3bd"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_768_seed3/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_768_seed3/history.csv",
+    "sha256": "987ecb436d920ef29da54ecf8fae4e61a8bc3e3d20ed53f31eba2a002ba779f3"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_768_seed3/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_768_seed3/result.txt",
+    "sha256": "75153050b2c06b9e954511d44eb24b12c30e5e7e6c5a501885ff3b9d5736de9e"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_deep1536_seed1/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_deep1536_seed1/history.csv",
+    "sha256": "c057b1374786ff0a21f1b63cfd86b1163786f7e2ff123259ebbf2cad5c3032ac"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_deep1536_seed1/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_deep1536_seed1/result.txt",
+    "sha256": "7b6cfde2ff165fe5aeba17fe9dd91e8af35c9d105525e4e32dedc5a9f409b5a2"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_deep1536_seed2/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_deep1536_seed2/history.csv",
+    "sha256": "46e711eb90f6ab8168095bcc28abdf489640abbfdef19ce3589dae020c759942"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_deep1536_seed2/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_deep1536_seed2/result.txt",
+    "sha256": "7504ff7a1230cafe90343db8eb5b9c5dc9fb6ae8eb44555151420ef53253c703"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_deep1536_seed3/history.csv",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_deep1536_seed3/history.csv",
+    "sha256": "f963360bc3f672422e428bc0b62ab3e987b80c73447d7cb71afd4d5b01212de9"
+  },
+  {
+    "source": "10.20前/results_cifar100_exp2/ffn_deep1536_seed3/result.txt",
+    "destination": "01_legacy_224_50epochs/results_cifar100_exp2/ffn_deep1536_seed3/result.txt",
+    "sha256": "2724ac667141e4dcef28705b5c83e7b108a888367764079478f046e456c4862f"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/accuracy_comparison.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/accuracy_comparison.pdf",
+    "sha256": "4e5c3229e8a63e700cc50cf77aba5ab937394759e0352a1b0b2828cda3f759b3"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/accuracy_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/accuracy_comparison.png",
+    "sha256": "71fad9fc0047b7203b9a0fe6ea86c482088e9b0c1a288d07220fd34c4d0393a9"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/all_runs.csv",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/all_runs.csv",
+    "sha256": "ac4109fab0a20fe933c45c7a8c730e2e47c5d236f490f180fefdccb42e3dc8f3"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/full_seed_curves.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/full_seed_curves.pdf",
+    "sha256": "121efbf1594f02b3c34ede03ab0a59d921132828ffc8c41c1106f2b897d828a1"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/full_seed_curves.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/full_seed_curves.png",
+    "sha256": "25a4a74d449a029c260bdbf6fadf9b39c1323b263494c9ce30a69af674224fba"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/identity_seed_curves.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/identity_seed_curves.pdf",
+    "sha256": "73dd53a0a80f40a652c091fcb9d2b105f9214bb1976a2bec347bb1dec886aa94"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/identity_seed_curves.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/identity_seed_curves.png",
+    "sha256": "0bf7fa06b8ecfbb8a1d92150fefc8bb9e19677e8b75bb07f7034d878a84a8c26"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/mean_training_curves.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/mean_training_curves.pdf",
+    "sha256": "a13cd359bf2b11ee188939b49671bfcafdf65015be11ba1422786adc42b1f425"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/mean_training_curves.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/mean_training_curves.png",
+    "sha256": "4943554b2d298b609c54d3f45c7acc0a51837793b3097b84fa498fd9e5da1f04"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/no_ffn_seed_curves.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/no_ffn_seed_curves.pdf",
+    "sha256": "916df4dccbc54a0a9c9899be22832a1b805bb8cff7296950c750877f842c5b47"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/no_ffn_seed_curves.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/no_ffn_seed_curves.png",
+    "sha256": "60aa5b6be2846ef7911c8218af246b45a5450b7e9968ca2b3b301322e555320d"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/results_table.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/results_table.pdf",
+    "sha256": "f191a08b81953fed84300080bcc3c99fb0f8350677b2790d1d59c5e8921e53b0"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/results_table.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/results_table.png",
+    "sha256": "dfa7a5c4dd5cb4806f73b0151663849c7b05758d9a822144946b756f3c47a770"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/summary_numeric.csv",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/summary_numeric.csv",
+    "sha256": "b4132a8d10361a23e35c1513c45d9f92b05f0cde240e5aba54294acaea8b3f5f"
+  },
+  {
+    "source": "10.20前/comparison_cifar100/summary_readable.csv",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100/summary_readable.csv",
+    "sha256": "b0b919a816fd4bc6b02c3a8463f1d6270eedaaa83c12b6abc5898f393165e610"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/accuracy_comparison.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/accuracy_comparison.pdf",
+    "sha256": "8e30c8b1f31d9207ece4e63b6893b41fde52340d77fb6baf9dfad7985a497c5d"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/accuracy_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/accuracy_comparison.png",
+    "sha256": "952da5c7e9b753f82e87a7adea75711604e174f9115bc7dda6db55986a511747"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/mean_training_curves.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/mean_training_curves.pdf",
+    "sha256": "30ebcd6ca503c83a30a386fd245ed889b7d90fa25d3c2828252757c6e6d307a8"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/mean_training_curves.png",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/mean_training_curves.png",
+    "sha256": "dc3321b611ebce62750e769135a7e22ecfe83baffe26763a9a4e3897408a16c6"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/results_summary.txt",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/results_summary.txt",
+    "sha256": "71e34069046b2fe7f5e1e62d41439c7c4f2ca78520c4a5787418dc094a90cec0"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/seed_level_results.csv",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/seed_level_results.csv",
+    "sha256": "7415ad4503523a5de92de7aacb16e6b39c1be7d9002e7dd59fbe2f9a528fc7d7"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/summary_numeric.csv",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/summary_numeric.csv",
+    "sha256": "dd35a33074db1685489b7aed748480f3bd567f815a6fa492d5c4b9dbe4600fef"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/summary_readable.csv",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/summary_readable.csv",
+    "sha256": "cd4ef9931a5c6a7b74793c919f6ca540b1f10b8bc6185ebc0371b0a80a0218f1"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/test_accuracy_comparison.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/test_accuracy_comparison.pdf",
+    "sha256": "6a24f15c5256c5bc2dfe7baec07c1998a0650d2789be8ce09069d6d401beb226"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/test_accuracy_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/test_accuracy_comparison.png",
+    "sha256": "131b91f1aa9dd3be75bf25e913b7f517a4d5730862fb334ecfdd2a886f14a203"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/train_acc_comparison.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/train_acc_comparison.pdf",
+    "sha256": "f4c2fe9d23474bc4632d181eb632b8955673575b7de2210a386d43c9ed50e0f6"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/train_acc_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/train_acc_comparison.png",
+    "sha256": "842db522d9caaf84d91dac1db862ae8d55745d8b668381bfc0f0af9e4b98b617"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/train_loss_comparison.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/train_loss_comparison.pdf",
+    "sha256": "d23658832fd05e9a2b5736094ea9d6ce952563ee3c143cc9a5a47c245429e3aa"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/train_loss_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/train_loss_comparison.png",
+    "sha256": "a4ff434b08cea9228f050fa51f89253b07adb589d0ce1900e73969158e962c5d"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/val_acc_comparison.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/val_acc_comparison.pdf",
+    "sha256": "a1a65e6d490a562a9f7731f80981cd0532821d6e163f29582f8c7a35072418b3"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/val_acc_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/val_acc_comparison.png",
+    "sha256": "8775511d40276de3df2926233d297fbc48b6a5ed3f06cbe4bb797382e0445599"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/val_loss_comparison.pdf",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/val_loss_comparison.pdf",
+    "sha256": "ab7ae25460b79bfd8b9cbb48c3e09f5b0fc1c1773f0688688c873019b01703d3"
+  },
+  {
+    "source": "10.20前/comparison_standard_noffn/val_loss_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_standard_noffn/val_loss_comparison.png",
+    "sha256": "2109761ef8010a53c5e003b8b7e2a1894af21b4bfe6c889973c39d17d83402c0"
+  },
+  {
+    "source": "10.20前/comparison_cifar100_exp2/best_val_acc_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100_exp2/best_val_acc_comparison.png",
+    "sha256": "4950a2314c5b77fb6994e3539218d9c42773dffe31c8a15f27c4cd54adaa37b3"
+  },
+  {
+    "source": "10.20前/comparison_cifar100_exp2/seed_results.csv",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100_exp2/seed_results.csv",
+    "sha256": "44e6262d15530f26e74ec76c77b1f72b16a7b90b46b636e95fc29f7fe2a69594"
+  },
+  {
+    "source": "10.20前/comparison_cifar100_exp2/summary.csv",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100_exp2/summary.csv",
+    "sha256": "9a0497a2ceb1da736973a073176d4f4c90a3b0ff78f5966a7174f1a1c3baa3c5"
+  },
+  {
+    "source": "10.20前/comparison_cifar100_exp2/summary.txt",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100_exp2/summary.txt",
+    "sha256": "a60a5f15b570e8bd7f03575cf7b9671deeda6996e1a0c0eca8029ff1086b0ee1"
+  },
+  {
+    "source": "10.20前/comparison_cifar100_exp2/train_acc_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100_exp2/train_acc_comparison.png",
+    "sha256": "3fc37713e8ec2c2347e3c2c16a161760ed1f8eea6666f15d7ce8469762c65171"
+  },
+  {
+    "source": "10.20前/comparison_cifar100_exp2/train_loss_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100_exp2/train_loss_comparison.png",
+    "sha256": "ff3b71ca8ab7d71b45d6ef6bebd5093fcb7b9c761d5f8ca99120a55a0be06bc5"
+  },
+  {
+    "source": "10.20前/comparison_cifar100_exp2/val_acc_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100_exp2/val_acc_comparison.png",
+    "sha256": "a018f27acedac266db8397e163dc09cf92ddd7d781363afcd6aa94a33f216679"
+  },
+  {
+    "source": "10.20前/comparison_cifar100_exp2/val_loss_comparison.png",
+    "destination": "01_legacy_224_50epochs/comparison_cifar100_exp2/val_loss_comparison.png",
+    "sha256": "d704f4450db3d046fa15ea40c99a6d8bcd720536f25aad945c4702ed7e69ad69"
+  },
+  {
+    "source": "train_ffn_cifar100.py",
+    "destination": "02_improved_32_80epochs/code/train_ffn_cifar100.py",
+    "sha256": "60f3d1d2a357e3554a15fcb0e308a3d1d8588ca2bcd67f4ce042b27f14a086d8"
+  },
+  {
+    "source": "train_ffn_cifar100_exp2.py",
+    "destination": "02_improved_32_80epochs/code/train_ffn_cifar100_exp2.py",
+    "sha256": "4c79581446b14e648c791e20481baa6ee7bf5949f19257f324b7e3a434da0ca1"
+  },
+  {
+    "source": "plot_experiment_results.py",
+    "destination": "02_improved_32_80epochs/code/plot_experiment_results.py",
+    "sha256": "63148dadd5bcb7fd122fcdb33d1c4fadc7edea5cd8694e9fe72b4ee1ce86059d"
+  },
+  {
+    "source": "plot_cifar100_exp2.py",
+    "destination": "02_improved_32_80epochs/code/plot_cifar100_exp2.py",
+    "sha256": "bb9f9163ca89f8e191b31f372e727f8ae601f53a96a92760876eb68fde3a1143",
+    "source_sha256": "adee9ccedbca000fb7799262d189c28b26e8f801a05301b10ad8b95d3e98c5d2",
+    "note": "为归类到code目录调整相对路径，原始脚本未修改。"
+  },
+  {
+    "source": "run_exp2_deeper.sh",
+    "destination": "02_improved_32_80epochs/code/run_exp2_deeper.sh",
+    "sha256": "45fd9879c52fd40798b7496c4c05117d08e41d0fbaf0a19a9f3e10dacd6e0d30",
+    "source_sha256": "d10acf5befa13eb1a1e4e7f6a0283e99d9c8acae14d54cb23ba2eb52c4a736b2",
+    "note": "为归类到code目录调整相对路径，原始脚本未修改。"
+  },
+  {
+    "source": "results_cifar100_80/full_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/full_seed1/history.csv",
+    "sha256": "e29907fb3f91c2fdea066de3d7497c682e94d43b6c27ec7138452eb03298c27e"
+  },
+  {
+    "source": "results_cifar100_80/full_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/full_seed1/result.txt",
+    "sha256": "8b31cc8f7a21eacb45084c72770ea109f248f966d5686d536edd85fee1782fce"
+  },
+  {
+    "source": "results_cifar100_80/full_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/full_seed2/history.csv",
+    "sha256": "205762e46b2b049782af2d89ff866fc4ef00cfbf1fcb6a10e2f1db16dfb00e0a"
+  },
+  {
+    "source": "results_cifar100_80/full_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/full_seed2/result.txt",
+    "sha256": "08f7d07ebe3965f1eec4b9b2a5a2ca1d3964c32f684f6d34cbebe2d844c62ce2"
+  },
+  {
+    "source": "results_cifar100_80/full_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/full_seed3/history.csv",
+    "sha256": "6603b98ba6a14c2145437f7ec698955e87446d8b5fddf97e1339b66bee9945dc"
+  },
+  {
+    "source": "results_cifar100_80/full_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/full_seed3/result.txt",
+    "sha256": "ff4b239409cff6c116bade41b5ccdbdc3b2943ddcbb85ffe506f6798068c8d94"
+  },
+  {
+    "source": "results_cifar100_80/identity_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/identity_seed1/history.csv",
+    "sha256": "482f615f4c1783a56e7a91ea8dc468a11f6c06f483f43f048642f6b70ffd06ca"
+  },
+  {
+    "source": "results_cifar100_80/identity_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/identity_seed1/result.txt",
+    "sha256": "140e06ce0859ca4056a4250cc88afbb052fb2c4ed9eab0e199d8941f51cf563d"
+  },
+  {
+    "source": "results_cifar100_80/identity_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/identity_seed2/history.csv",
+    "sha256": "1bf55c9855fe42dd079b05f15a1574e3699292c80899b46fabfcdb1c6e5ab301"
+  },
+  {
+    "source": "results_cifar100_80/identity_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/identity_seed2/result.txt",
+    "sha256": "4c2ea14b24f370df4a37c4a2f9ffe0005f140bab38298a25f5d89e981853e016"
+  },
+  {
+    "source": "results_cifar100_80/identity_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/identity_seed3/history.csv",
+    "sha256": "5efd1c963135f8aa704de8d97301a473c1bd00f7d401e9a3fc169b4436db8620"
+  },
+  {
+    "source": "results_cifar100_80/identity_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/identity_seed3/result.txt",
+    "sha256": "7342f39191fe7009cb88d9d068e04779d27976a69f0c1b2601abe0d9de0de0a6"
+  },
+  {
+    "source": "results_cifar100_80/no_ffn_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/no_ffn_seed1/history.csv",
+    "sha256": "1121552e4bf8327707960f8d61c33fc8a85cb9eb35d48f31619d7e03a89a4385"
+  },
+  {
+    "source": "results_cifar100_80/no_ffn_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/no_ffn_seed1/result.txt",
+    "sha256": "528ef9822f9cb2822d1a5763314b277ee3c32d9b36a47a83e8bbab57bb262d9b"
+  },
+  {
+    "source": "results_cifar100_80/no_ffn_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/no_ffn_seed2/history.csv",
+    "sha256": "7a2d197d429278a25027ab71bcb9207c5e7300a960be79795142e8b87844e47b"
+  },
+  {
+    "source": "results_cifar100_80/no_ffn_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/no_ffn_seed2/result.txt",
+    "sha256": "7bddc4f79435b238cb54f16b1cdacd81e251d99741a28a3fe58fc4a52e70145c"
+  },
+  {
+    "source": "results_cifar100_80/no_ffn_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/no_ffn_seed3/history.csv",
+    "sha256": "5178222425a1258439f938d38177f77bbb4d154ec5195fdec7c85e33712c451b"
+  },
+  {
+    "source": "results_cifar100_80/no_ffn_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_80/no_ffn_seed3/result.txt",
+    "sha256": "ee9c1f87d9c66971696142196d034f0e01c439a1d65a8a23c899fe313e5ec539"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_1536_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_1536_seed1/history.csv",
+    "sha256": "75fdc5da68b862ec5c59be643abe64c820ac489c58dbd6b00901c1fd5de00e37"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_1536_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_1536_seed1/result.txt",
+    "sha256": "fdb3e475dd764199ab566eb5fa01edd9205a96a5f3b942ab4a20137e9420d2b8"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_1536_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_1536_seed2/history.csv",
+    "sha256": "399ad204d19832c5a432ced538f15b35cd4fad1f09b15c8f0c2e453a15d12cc2"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_1536_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_1536_seed2/result.txt",
+    "sha256": "e808a8dbf52a23aa80dc9483b6c77a16c0525471c8275dc08afb4fb4549dd4d6"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_1536_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_1536_seed3/history.csv",
+    "sha256": "8cd83f235918e683ea2a7682b6a6828bcca4d5304f4e6dc1bbd402446654c065"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_1536_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_1536_seed3/result.txt",
+    "sha256": "2972a9aea714cfe8c2b1b83b6e40b3f6f44df5a0c237de300770064f9aabc8ec"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_3072_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_3072_seed1/history.csv",
+    "sha256": "32d55dab64b978c8d73b833ba9c17be285ed1e07340e92f73c3b109b7c65a693"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_3072_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_3072_seed1/result.txt",
+    "sha256": "71da5ca814349209582d8f7f72779b33e871e85c141e04c555454905381b4f7d"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_3072_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_3072_seed2/history.csv",
+    "sha256": "479972757c3a7be94b70e513e9ebbba4213de9ade8bfefc1e353dbe1d54343a1"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_3072_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_3072_seed2/result.txt",
+    "sha256": "2d8e449bdfe917bda6001607f1e2be97de4c4e260e4f3bf0ed75d8a8b6a08eda"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_3072_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_3072_seed3/history.csv",
+    "sha256": "77ff1d854e60c7d8f7aa7fcd5c0265e406f215ed1e693fe4d30d07a21a6802fd"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_3072_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_3072_seed3/result.txt",
+    "sha256": "c64b925a04e2dd312f7308682dbf683703f836cbf1a9f63c5a8a27a3058a9082"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_6144_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_6144_seed1/history.csv",
+    "sha256": "061c3c000bbd44031d41279c7177ff1663e6e891624fd7a83a37e33445798269"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_6144_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_6144_seed1/result.txt",
+    "sha256": "484f5f8fa48e322a9fe6846834b654869ee969b5d9d5eec4ca746d18fed5aca7"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_6144_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_6144_seed2/history.csv",
+    "sha256": "eb587d205b4c6c99456660b321b02c6ba6e540dd8b7766f9cc5919fa255c84a1"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_6144_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_6144_seed2/result.txt",
+    "sha256": "ed0bc1e2ed95c0d11769fe7853eea62e5f78f8cf87d0607cfcac59d3b6b7d976"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_6144_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_6144_seed3/history.csv",
+    "sha256": "4e897807f074df3360a66319b45aa208f42606e8c04be2f0d26a6fa1f504d2b0"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_6144_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_6144_seed3/result.txt",
+    "sha256": "a32e4059fad29a5c10625053262da0d742b77bb5300c74ff8a5fa6757c32b77c"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_768_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_768_seed1/history.csv",
+    "sha256": "0f28d49c16dd382201b64ca740a9cf8c900a2a89d5b4318bb43cb2a8744ba46f"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_768_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_768_seed1/result.txt",
+    "sha256": "f0bdf6b6ab01563ce4667aff90fa2bdb895588f0d8e41c87ccc1e3443e27d79d"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_768_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_768_seed2/history.csv",
+    "sha256": "1ed262b0dc73f21a9eb3b9dca9d090ae0d4faab7aa4e1a8e695f9ec34dde0b72"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_768_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_768_seed2/result.txt",
+    "sha256": "6a0d05f1fbd4a225fde85068b3c99ab36daeae86589660e3e4f9abf6da849a54"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_768_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_768_seed3/history.csv",
+    "sha256": "baf01560738c3550880005eb92d2c34a30ada4639d3f17f1766849561fc3687e"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_768_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_768_seed3/result.txt",
+    "sha256": "db9d656e7f8ec839baaa138795b845bb72d45663cd126c556b431f25427a4750"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep1536_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep1536_seed1/history.csv",
+    "sha256": "018a3ffa088ad2fc0981ec9a03343be5549f2137c4e681734505150da0896be0"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep1536_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep1536_seed1/result.txt",
+    "sha256": "5d22d6dd53bc2838360226e33f2d38537dbc2ee54ba3c666082e8cf108232ae3"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep1536_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep1536_seed2/history.csv",
+    "sha256": "047a2bafe6a23b05a945de25cfea31b74017a36e38d1dafb20a7359a3697bf11"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep1536_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep1536_seed2/result.txt",
+    "sha256": "4d86bf979270c7997e75d4003e021d933b1aaca2b1ab73660e9ea76cf1645121"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep1536_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep1536_seed3/history.csv",
+    "sha256": "4f7858c5651a5a4b4b0f13537a26b64c7a239d989c55a5ba261d87316fc9f01a"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep1536_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep1536_seed3/result.txt",
+    "sha256": "458cec47296cb1ac90b2a760ea535a14e021cc2fe2293a3607b5cc6c2422e9c0"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768_1536_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768_1536_seed1/history.csv",
+    "sha256": "27ddc683d68ee418f1d2c2c188f0c5531b220ca787ef5f20e797c8fcb98acaa7"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768_1536_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768_1536_seed1/result.txt",
+    "sha256": "a8662fce782c36f3f39ca75157515894ce5d1aec4474bdb16bc3d7ce0c0ead7a"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768_1536_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768_1536_seed2/history.csv",
+    "sha256": "977ca0ecf19f192bfe973a998a6da1d185994c358965672889bdc63409e7cd28"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768_1536_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768_1536_seed2/result.txt",
+    "sha256": "9cc7df367ec00cb1dfd1a934368849877cc2944e8c9903b6325c252b1435f885"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768_1536_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768_1536_seed3/history.csv",
+    "sha256": "b380406bc8b14ada2a27a285184e47aa0a22c3a7d6812d8c87f9300496f6c167"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768_1536_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768_1536_seed3/result.txt",
+    "sha256": "8f370520529197629ca81f31dc2ac24b237f2b85321e75d370dd2a9540e331e4"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768x4_seed1/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768x4_seed1/history.csv",
+    "sha256": "6ef6e2e122fb30a44e9d9cb2aaaf837d39186ab960baa243a4df00443390e190"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768x4_seed1/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768x4_seed1/result.txt",
+    "sha256": "faf7b22a1d4374fa14845d7ea730d3755ca23c586b7d094ba41a1ab68f4f4279"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768x4_seed2/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768x4_seed2/history.csv",
+    "sha256": "7b854a66c923e372b3c4414162a4967a939a61e8db3e3d373afe4374a4abd7a4"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768x4_seed2/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768x4_seed2/result.txt",
+    "sha256": "8f98f23907ba0c24a3a2ca45f72e6138f90911ce66a023299dc1bf988f398756"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768x4_seed3/history.csv",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768x4_seed3/history.csv",
+    "sha256": "cf37003be46e2d0002533952607d0d4b5f58fe6e6e31f61195624d84782895ee"
+  },
+  {
+    "source": "results_cifar100_exp2/ffn_deep768x4_seed3/result.txt",
+    "destination": "02_improved_32_80epochs/results_cifar100_exp2/ffn_deep768x4_seed3/result.txt",
+    "sha256": "d89af8fe26191de7a3fc4d7869f9ed27561b09d183c71cad3a10e96f0e11bdee"
+  },
+  {
+    "source": "figures_results_cifar100_80/accuracy_comparison.pdf",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_80/accuracy_comparison.pdf",
+    "sha256": "5915e4ff9fd6bf35200d8aaf1d35b94d707b6ece53eba05122f5aaf6a5de5475"
+  },
+  {
+    "source": "figures_results_cifar100_80/accuracy_comparison.png",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_80/accuracy_comparison.png",
+    "sha256": "1638c167830a775dbed2d0be4413fad86dda61897dd48c9eb1fa9471148d21d6"
+  },
+  {
+    "source": "figures_results_cifar100_80/training_curves.pdf",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_80/training_curves.pdf",
+    "sha256": "71236a4b68e08cfab3c3b3500c1a46204e198806525c0d1ea1c9b7960f095917"
+  },
+  {
+    "source": "figures_results_cifar100_80/training_curves.png",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_80/training_curves.png",
+    "sha256": "3dfa1d9baa17f0d6c9e972117294dacd634b52947e75aa98877301636fa2e8ed"
+  },
+  {
+    "source": "figures_results_cifar100_exp2/accuracy_comparison.pdf",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_exp2/accuracy_comparison.pdf",
+    "sha256": "c05e3d8706c2065c627c741225ba36215c1df3544b75bb72c16632f63a280933"
+  },
+  {
+    "source": "figures_results_cifar100_exp2/accuracy_comparison.png",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_exp2/accuracy_comparison.png",
+    "sha256": "bac247ec5aefcacc65adce27c51ee952d1ffdbca41b4a7f271e6d038736cd723"
+  },
+  {
+    "source": "figures_results_cifar100_exp2/resource_comparison.pdf",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_exp2/resource_comparison.pdf",
+    "sha256": "2c1024330fa60c64643b550c280e139b62240ef3ee351d982a129a438da9d21d"
+  },
+  {
+    "source": "figures_results_cifar100_exp2/resource_comparison.png",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_exp2/resource_comparison.png",
+    "sha256": "21e657dff1d50b5c50394f04a37caa4f155527dff4ce141593f65109fcd39c57"
+  },
+  {
+    "source": "figures_results_cifar100_exp2/summary.csv",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_exp2/summary.csv",
+    "sha256": "fe2ab1ff28452b744320b5a506c0add06c6ac7343cf2bee9e1a51f060a997aac"
+  },
+  {
+    "source": "figures_results_cifar100_exp2/training_curves.pdf",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_exp2/training_curves.pdf",
+    "sha256": "52a4fd13110aac87829ce3c2f0a3f67691f0c4f2a2a6ce1dd30479c3b83e037d"
+  },
+  {
+    "source": "figures_results_cifar100_exp2/training_curves.png",
+    "destination": "02_improved_32_80epochs/figures_results_cifar100_exp2/training_curves.png",
+    "sha256": "646328d0bdbf1c8dd86fccf25b2ebd3afd44a7322449661a493ee5bc2ef4f4c0"
+  },
+  {
+    "source": "reports/10.20ViT实验改进.docx",
+    "destination": "reports/10.20ViT实验改进.docx",
+    "sha256": "75ca6df9b363a01659df86c32ad7a546ebe46fc970002d015ab48272c9a0d461"
+  },
+  {
+    "source": "reports/ViT_CIFAR100_实验报告(10.23).docx",
+    "destination": "reports/ViT_CIFAR100_实验报告(10.23).docx",
+    "sha256": "3578cd26dac35d619c4ee62f68b8ee714d654f53bd7f02e26f58d426569e54b5"
+  },
+  {
+    "source": "reports/ViT实验一_CIFAR100_实验报告.docx",
+    "destination": "reports/ViT实验一_CIFAR100_实验报告.docx",
+    "sha256": "c38b57a65c4995ebd7d66f6bbfabbe123b7fb4a159ba950c3ab0f2d6bd5500f4"
+  },
+  {
+    "source": "reports/ViT实验二_CIFAR100_总结报告.docx",
+    "destination": "reports/ViT实验二_CIFAR100_总结报告.docx",
+    "sha256": "950ccb9c705e6047af06a9e735747345b5ae1e064535c452a93a25258db6f3d8"
+  }
+]

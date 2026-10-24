@@ -1,0 +1,21 @@
+{
+  "epochs": 50,
+  "batch_size": 64,
+  "seed": 1,
+  "split_seed": 42,
+  "backbone_lr": 3e-05,
+  "ffn_lr": 0.0001,
+  "weight_decay": 0.01,
+  "workers": 4,
+  "val_size": 5000,
+  "data_dir": "./data_cifar100",
+  "out": "/root/autodl-tmp/vit_finetune/results_cifar100_pretrained/full_seed1",
+  "mode": "full",
+  "experiment": "pretrained_standard",
+  "pretrained_weights": "ViT_B_16_Weights.IMAGENET1K_V1",
+  "ffn_initialization": "keep_pretrained",
+  "classifier_initialization": "random",
+  "training_scope": "full_fine_tuning",
+  "source_script": "/root/autodl-tmp/vit_finetune/train_ffn_cifar100.py",
+  "note": "Reuse original training pipeline; disable FFN reinitialization only."
+}
